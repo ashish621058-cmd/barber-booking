@@ -1,0 +1,34 @@
+[
+  {
+    "id": "haircut",
+    "name": "Hair Cut",
+    "description": "Classic or modern styled haircut, includes wash.",
+    "price": 150,
+    "duration": 30,
+    "active": true
+  },
+  {
+    "id": "beard",
+    "name": "Beard Styling",
+    "description": "Beard shape-up, trim and hot towel finish.",
+    "price": 100,
+    "duration": 20,
+    "active": true
+  },
+  {
+    "id": "hairbeard",
+    "name": "Hair + Beard",
+    "description": "Full grooming combo - haircut and beard styling.",
+    "price": 300,
+    "duration": 60,
+    "active": true
+  },
+  {
+    "id": "facial",
+    "name": "Facial",
+    "description": "Cleansing facial with massage and skin care.",
+    "price": 400,
+    "duration": 45,
+    "active": true
+  }
+]

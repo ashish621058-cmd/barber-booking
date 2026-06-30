@@ -1,0 +1,74 @@
+{
+  "shopName": "The Royal Cut",
+  "tagline": "Sharp fades. Sharper service.",
+  "phone": "+919999999999",
+  "whatsapp": "919999999999",
+  "address": "12 MG Road, Near City Center, Ahmedabad, Gujarat",
+  "mapLink": "https://maps.google.com/?q=12+MG+Road+Ahmedabad",
+  "about": "Run by a barber with over 10 years of experience, The Royal Cut blends classic grooming with modern style. Walk in for a haircut, walk out with confidence.",
+  "heroImage": "",
+  "slotIntervalMinutes": 30,
+  "advanceBookingDays": 14,
+  "workingHours": {
+    "monday": {
+      "closed": false,
+      "open": "09:00",
+      "close": "20:00"
+    },
+    "tuesday": {
+      "closed": true,
+      "open": "09:00",
+      "close": "20:00"
+    },
+    "wednesday": {
+      "closed": false,
+      "open": "09:00",
+      "close": "20:00"
+    },
+    "thursday": {
+      "closed": false,
+      "open": "09:00",
+      "close": "20:00"
+    },
+    "friday": {
+      "closed": false,
+      "open": "09:00",
+      "close": "20:00"
+    },
+    "saturday": {
+      "closed": false,
+      "open": "09:00",
+      "close": "21:00"
+    },
+    "sunday": {
+      "closed": false,
+      "open": "10:00",
+      "close": "18:00"
+    }
+  },
+  "holidays": [
+    "2026-01-26",
+    "2026-08-15"
+  ],
+  "reviews": [
+    {
+      "name": "Rohit Sharma",
+      "rating": 5,
+      "comment": "Best fade in town, very professional."
+    },
+    {
+      "name": "Aman Patel",
+      "rating": 5,
+      "comment": "Clean shop, no waiting because of online booking."
+    },
+    {
+      "name": "Vivek Joshi",
+      "rating": 4,
+      "comment": "Great beard styling, will come again."
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "passwordHash": "$2a$10$WQhkbOs3ouPKwKIgZT8V8ueGEo2r84Jbt8ru9cDZQ.eHdsvmKNZjW"
+  }
+}

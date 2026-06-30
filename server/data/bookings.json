@@ -1,0 +1,18 @@
+[
+  {
+    "bookingId": "BK-27E90854",
+    "customerName": "Ashish Yadav",
+    "phone": "8320720649",
+    "service": {
+      "id": "haircut",
+      "name": "Hair Cut",
+      "price": 150
+    },
+    "date": "2026-07-01",
+    "time": "09:00",
+    "duration": 30,
+    "notes": "",
+    "status": "completed",
+    "createdAt": "2026-06-30T09:27:44.210Z"
+  }
+]
